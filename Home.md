@@ -9,4 +9,4 @@ Attol — это модульная опенсорсная платформа д
 
 ## О проекте
 
-Attol объединяет видео, чаты, инструменты для коллаборации и интеграции со сторонними сервисами, такими как YouTube, Telegram, GitHub и другими. Подробнее о проекте читайте в [README](https://github.com/NickNameYouTuber/messenger-app/master/README.md).
+Attol объединяет видео, чаты, инструменты для коллаборации и интеграции со сторонними сервисами, такими как YouTube, Telegram, GitHub и другими. Подробнее о проекте читайте в [README](https://github.com/NickNameYouTuber/messenger-app/blob/master/README.md).
